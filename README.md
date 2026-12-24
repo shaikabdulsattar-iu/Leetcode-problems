@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0343-integer-break) |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
