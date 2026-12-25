@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0037-sudoku-solver) |
+| [0066-plus-one](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0088-merge-sorted-array) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0070-climbing-stairs) |
