@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0204-count-primes) |
 | [0227-basic-calculator-ii](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0292-nim-game) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0657-robot-return-to-origin) |
 | [1518-water-bottles](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/1518-water-bottles) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0258-add-digits) |
 | [0866-prime-palindrome](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0866-prime-palindrome) |
 | [1952-three-divisors](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
