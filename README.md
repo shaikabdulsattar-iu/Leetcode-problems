@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0037-sudoku-solver) |
 | [0075-sort-colors](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0078-subsets) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
