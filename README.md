@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2235-add-two-integers) |
 | [2427-number-of-common-factors](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2427-number-of-common-factors) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
+| [2469-convert-the-temperature](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2614-prime-in-diagonal](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2614-prime-in-diagonal) |
 | [2761-prime-pairs-with-target-sum](https://github.com/shaikabdulsattar-iu/Leetcode-problems/tree/master/2761-prime-pairs-with-target-sum) |
