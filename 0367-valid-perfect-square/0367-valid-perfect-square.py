@@ -1,5 +1,6 @@
 class Solution:
     def isPerfectSquare(self, num: int) -> bool:
-        return (int(num ** 0.5)) ** 2 == num
-       
-       
+        x = num
+        while x * x > num:
+            x = (x + num // x) // 2
+        return x * x == num
